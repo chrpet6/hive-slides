@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hive slides</title>
+<meta name="description" content="Make on-brand Hive Streaming decks in PowerPoint, with or without AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#FAFAFA; --card:#FFFFFF; --line:#E6E5E3; --ink:#1B1A19; --ink-strong:#0B0A08; --muted:#6D6C6B; --faint:#A9A8A7; --teal:#1A6872; --teal-2:#2CA0AB; --soft:#F0EFEE; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 Geist, system-ui, sans-serif; }
+  a { color: var(--teal); text-underline-offset: 3px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 32px 0 0; }
+  header img { height: 28px; display: block; }
+  .hero { padding: 72px 0 40px; }
+  h1 { font-weight: 500; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 16px; text-wrap: balance; }
+  .lead { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0; text-wrap: pretty; }
+  h2 { font-weight: 500; font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 8px; text-wrap: balance; }
+  h3 { font-weight: 500; font-size: 20px; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 8px; color: var(--ink-strong); }
+  section { padding: 40px 0; }
+  .sub { color: var(--muted); margin: 0 0 24px; max-width: 680px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+  .grid.four { grid-template-columns: repeat(4, 1fr); }
+  .shots { grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 900px) { .grid.four, .shots { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid, .grid.four, .shots { grid-template-columns: 1fr; } }
+  .card { justify-content: flex-start; background: var(--card); border: 1.5px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  .card .btn { margin-top: auto; }
+  .card p + .btn { margin-top: auto; padding-top: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; align-self: flex-start; background: var(--ink-strong); color: #fff; text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 18px; border-radius: 999px; }
+  .btn:hover { background: var(--teal); }
+  .btn.ghost { background: #fff; color: var(--ink); border: 1.5px solid var(--line); }
+  .btn.ghost:hover { border-color: var(--teal); color: var(--teal); }
+  .shots { display: grid; gap: 12px; margin-top: 16px; }
+  .shots img { width: 100%; border-radius: 12px; border: 1.5px solid var(--line); display: block; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
+  ol.steps li { counter-increment: s; position: relative; padding-left: 40px; color: var(--ink); font-size: 16px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; background: var(--soft); color: var(--teal); font-weight: 500; font-size: 14px; display: grid; place-items: center; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 500; color: var(--muted); background: var(--soft); border-radius: 999px; padding: 3px 10px; align-self: flex-start; margin-bottom: 6px; }
+  .prompt { position: relative; background: #fff; border: 1.5px solid var(--line); border-radius: 20px; padding: 24px 24px 20px; }
+  .prompt pre { margin: 0; white-space: pre-wrap; font: 400 15px/1.6 Geist, system-ui, sans-serif; color: var(--ink); }
+  .prompt button { position: absolute; top: 16px; right: 16px; font: 500 14px Geist, system-ui, sans-serif; border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .prompt button:hover { border-color: var(--teal); color: var(--teal); }
+  .note { font-size: 15px; color: var(--muted); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: var(--soft); padding: 1px 6px; border-radius: 6px; }
+  footer { padding: 40px 0 56px; color: var(--faint); font-size: 14px; border-top: 1.5px solid var(--line); margin-top: 24px; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="img/wordmark-dark.png" alt="Hive Streaming"></header>
+
+  <div class="hero">
+    <h1>Hive slides</h1>
+    <p class="lead">Make on-brand Hive decks in PowerPoint. Start from the template yourself, or let Claude or ChatGPT build the deck from your notes.</p>
+  </div>
+
+  <section>
+    <h2>Download</h2>
+    <p class="sub">Everything is free to download. Install the Geist font first, or PowerPoint will swap it for another font and lines will break in the wrong places.</p>
+    <div class="grid four">
+      <div class="card">
+        <h3>PowerPoint template</h3>
+        <p>35 finished slides. Open it, keep the slides you need, change the words.</p>
+        <a class="btn" href="https://github.com/chrpet6/hive-slides/releases/latest/download/Hive-Master-Deck-2026.potx">Download .potx</a>
+      </div>
+      <div class="card">
+        <h3>AI package</h3>
+        <p>For Claude or ChatGPT. Slide library, instructions, icons, illustrations and the build script.</p>
+        <a class="btn" href="https://github.com/chrpet6/hive-slides/releases/latest/download/hive-slides.zip">Download .zip</a>
+      </div>
+      <div class="card">
+        <h3>Geist font</h3>
+        <p>Install Regular and Medium. Free, under the SIL Open Font License.</p>
+        <a class="btn ghost" href="https://fonts.google.com/specimen/Geist">Get Geist</a>
+      </div>
+      <div class="card">
+        <h3>Preview</h3>
+        <p>All 35 slides as a PDF, to see what is in the library.</p>
+        <a class="btn ghost" href="https://github.com/chrpet6/hive-slides/releases/latest/download/Hive-slide-library.pdf">Open PDF</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="img/slide-01.png" alt="Cover slide">
+      <img src="img/slide-12.png" alt="Two proof numbers">
+      <img src="img/slide-25.png" alt="Product slide, Hive Sense">
+      <img src="img/slide-33.png" alt="The icon set">
+    </div>
+  </section>
+
+  <section>
+    <h2>Build a deck with AI</h2>
+    <p class="sub">The AI never designs slides. It picks finished slides from the library, rewrites the words and checks that every line fits.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Claude</span>
+        <h3>Add it once as a skill</h3>
+        <ol class="steps">
+          <li>Download the AI package.</li>
+          <li>In Claude, open <strong>Settings → Capabilities</strong> and turn on code execution and file creation.</li>
+          <li>Under <strong>Skills</strong>, choose <strong>Upload skill</strong> and pick <code>hive-slides.zip</code>.</li>
+          <li>Start a new chat and paste the prompt below.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <span class="tag">ChatGPT</span>
+        <h3>Use a project</h3>
+        <ol class="steps">
+          <li>Download the AI package.</li>
+          <li>Create a project called Hive slides and add <code>hive-slides.zip</code> to its files.</li>
+          <li>Paste <a href="https://github.com/chrpet6/hive-slides/blob/main/package/SKILL.md">these instructions</a> into the project instructions.</li>
+          <li>Start a chat in the project and paste the prompt below.</li>
+        </ol>
+        <p class="note" style="margin-top:10px">No projects on your plan? Attach the zip to a normal chat and paste the instructions above your prompt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The prompt</h2>
+    <p class="sub">Fill in the brackets. Add your notes, numbers or an old deck as attachments.</p>
+    <div class="prompt">
+      <button type="button" id="copy">Copy</button>
+<pre id="prompt-text">Use the Hive slides package to build a deck in PowerPoint.
+
+Customer: [company]
+Audience: [who will see it, for example the head of internal communications and IT]
+Goal: [what they should decide or do after the meeting]
+Length: [number of slides, for example 8]
+My material: [paste notes, numbers and quotes, or say what is attached]
+
+Start with the storyline as a list of slide titles and wait for my OK. Then build the deck, run the check until it reports 0 faults, and give me the .pptx file. Do not invent numbers, customer names or quotes. Leave [placeholders] where something is missing.</pre>
+    </div>
+  </section>
+
+  <section>
+    <h2>Without AI</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Open the template. PowerPoint creates a new presentation with all 35 slides.</li>
+        <li>Delete the slides you do not need. Duplicate a slide if you need it twice.</li>
+        <li>Write over the texts. Keep each text about as long as the one you replace, and titles to two lines.</li>
+        <li>Swap images with right-click → Change Picture. Icons and illustrations are on slides 33 and 34.</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    Built from the Hive Master Deck in Figma. Source and build scripts on <a href="https://github.com/chrpet6/hive-slides">GitHub</a>. Customer logos and quotes are used with care: check with marketing before showing them to other customers.
+  </footer>
+</div>
+<script>
+  document.getElementById('copy').addEventListener('click', async (e) => {
+    await navigator.clipboard.writeText(document.getElementById('prompt-text').innerText);
+    e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1600);
+  });
+</script>
+</body>
+</html>

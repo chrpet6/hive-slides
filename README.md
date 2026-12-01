@@ -5,6 +5,7 @@ On-brand Hive Streaming PowerPoint decks without Figma: a library of 35 finished
 - **Using it (people):** open `out/Hive Master Deck 2026.potx`, keep the slides you need, change the texts.
 - **Using it (agents):** read [AGENTS.md](AGENTS.md).
 - **Preview:** `out/Hive slide library.pdf`.
+- **Sellers with Claude or ChatGPT:** the AI package (`build_package.py` → `dist/hive-slides.zip`) holds `package/SKILL.md`, `package/hive_slides.py`, the library, fonts, icons and illustrations. The landing page in `docs/` explains setup.
 
 ## Setup
 
