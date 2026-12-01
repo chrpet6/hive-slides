@@ -1,0 +1,6 @@
+fonttools==4.60.2
+lxml==6.2.1
+pillow==11.3.0
+PyMuPDF==1.26.5
+python-pptx==1.0.2
+uharfbuzz==0.51.7

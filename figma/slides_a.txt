@@ -1,0 +1,139 @@
+## 1999:24835 01 · Cover bg=FAFAFA
+I 1,1,1918,1078 2070:25980 Gradient
+I 121,97,284,60 1999:24837 Logo
+T 121,268,788,348 LT Title :: M|84|FFFFFF|86.5|-2.52|Video experiences for the live events that bring people along
+T 121,703,651,160 LT Subtitle :: R|28|FFFFFF|40|0|Hive Streaming. The Video Experience Platform for strategic live events that works with Microsoft Teams, Kaltura, Vimeo, and more, through 30+ integrations.
+I 960,70,1288,966 2070:4424 Hive Sense - Screen 3 - MacBook
+## 2335:2436 07 · Raising the video standard with Hive bg=FAFAFA
+T 121,97,778,134 LT Title :: M|64|1B1A19|67.2|-1.92|Enterprises are raising their video standard with Hive
+T 121,255,672,78 LT Paragraph :: R|28|808080|39.2|0|More organizations are choosing 1080p for their live events, and it’s reaching more viewers every year.
+T 121,453,279,118 LT Number :: M|128|1A6872|117.8|-5.12|1 in 3
+T 121,587,502,80 LT Label :: M|31|1B1A19|40.3|-0.31|Hive customers now enable 1080p, up from 1 in 5 in 2024
+T 121,723,319,118 LT Number :: M|128|1A6872|117.8|-5.12|+44%
+T 121,857,596,40 LT Label :: M|31|1B1A19|40.3|-0.31|more viewing time in 1080p than last year
+I 1031,185,768,712 2335:2449 Chart · 1080p share
+T 529,969,984,46 LT Source :: R|18|A9A8A7|23|0|Live events delivered with Hive with more than 10 viewers, excluding test events, January 1 to November 17, 2024–2026. 2027: forecast based on the average increase 2024–2026, same period.
+## 2006:24889 02 · Transformation · 39% bg=FAFAFA
+T 121,97,760,201 LT Title :: M|64|1B1A19|67.2|-1.92|Exceptional live video⏎is part of what makes transformation succeed
+T 121,330,700,80 LT Body :: R|28|6D6C6B|40|0|Hearing change explained live, and clearly, helps people understand why.
+T 121,566,439,198 LT Number :: M|220|1A6872|198|-8.8|39%
+T 121,776,640,82 LT Label :: M|34|6D6C6B|41.5|-0.68|of employees don’t feel informed about why their company is changing.
+T 121,874,260,28 LT Source :: R|20|A9A8A7|28|0|Staffbase and YouGov, 2025
+I 1001,97,798,805 2011:24891 Photo · leaders on screen, viewer on sof
+## 2014:24889 03 · What exceptional live video means bg=FAFAFA
+T 121,97,1678,67 LT Title :: M|64|1B1A19|67.2|-1.92|What exceptional live video means
+I 121,235,1140,643 2538:40915 Split screen · Without Hive / With Hive
+I 1341,335,64,64 2014:25003 Icon box
+T 1433,335,366,40 LT Card_title :: M|32|0B0A08|40|-0.32|Better reliability
+T 1433,383,366,68 LT Card_text :: R|24|6D6C6B|33.6|0|A freeze breaks the moment and takes attention with it
+I 1341,499,64,64 2014:25063 Icon box
+T 1433,499,366,40 LT Card_title :: M|32|0B0A08|40|-0.32|Higher quality
+T 1433,547,366,68 LT Card_text :: R|24|6D6C6B|33.6|0|A sharp picture and clear sound carry a leader’s conviction
+I 1341,663,64,64 2014:25242 Icon box
+T 1433,663,366,40 LT Card_title :: M|32|0B0A08|40|-0.32|Lower latency
+T 1433,711,366,68 LT Card_text :: R|24|6D6C6B|33.6|0|The whole company watches in sync, wherever they are
+## 2018:24889 04 · Lowest common denominator bg=FAFAFA
+T 121,97,685,201 LT Title :: M|64|1B1A19|67.2|-1.92|Most live events still run at the lowest common denominator
+T 121,574,516,192 LT Number :: M|200|1A6872|192|-8|1 in 10
+T 121,782,600,36 LT Label :: M|28|0B0A08|36.4|-0.28|live events, at most, offer 1080p today
+T 121,834,419,68 LT Comparison :: R|24|6D6C6B|33.6|0|The whole company watches at the level of its most constrained site*
+I 884,241,915,661 2207:21771 Chart · pie
+T 1246,982,240,25 LT Source :: R|18|A9A8A7|a|0|*Source: Hive customer data.
+## 2023:24889 05 · Playing it safe has become the standard bg=FAFAFA
+T 121,174,1678,67 LT Title :: M|64|1B1A19|67.2|-1.92|Playing it safe has become the standard
+B 121,364,543,460 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+I 159,402,120,120 2023:24917 Icon · large
+T 159,669,468,38 LT Card_title :: M|32|0B0A08|37.8|-0.64|“It worked” is the bar
+T 159,719,468,68 LT Card_text :: R|24|6D6C6B|33.6|0|Events are judged on whether the stream ran, not on what viewers experienced.
+B 688,364,543,460 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+I 726,402,120,120 2023:24918 Icon · large
+T 726,631,468,76 LT Card_title :: M|32|0B0A08|37.8|-0.64|The lowest common denominator decides
+T 726,719,468,68 LT Card_text :: R|24|6D6C6B|33.6|0|The whole company watches at the level of the most constrained site.
+B 1256,364,543,460 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+I 1293,402,120,120 2023:24919 Icon · large
+T 1293,631,468,76 LT Card_title :: M|32|0B0A08|37.8|-0.64|Nobody knows how good it could be
+T 1293,719,468,68 LT Card_text :: R|24|6D6C6B|33.6|0|So nobody asks for more, and the standard stays where it is.
+## 2031:24889 06 · A better way bg=FAFAFA
+T 121,97,1390,67 LT Title :: M|64|1B1A19|67.2|-1.92|A better way: the Hive Video Experience Platform
+T 121,194,1390,40 LT Body :: R|28|6D6C6B|40|0|Raise the video experience of every strategic live event, without raising the risk.
+B 121,290,543,653 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+T 159,328,103,44 LT Card_title :: M|34|0B0A08|a|-0.68|Before
+T 159,382,468,62 LT Card_text :: R|22|6D6C6B|30.8|-0.22|Know how high you can aim, before and between events
+B 159,462,133,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 174,475,10,10 2091:3668 Dot
+T 192,469,84,21 LT Hive_Sense :: M|16|262524|a|0|Hive Sense
+I 159,661,468,245 2031:24896 Device area
+B 688,290,543,653 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+T 726,328,103,44 LT Card_title :: M|34|0B0A08|a|-0.68|During
+T 726,382,468,62 LT Card_text :: R|22|6D6C6B|30.8|-0.22|Raise the video experience for every viewer, and control it live
+B 726,462,130,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 741,475,10,10 2104:24897 Dot
+T 759,469,81,21 LT Hive_eCDN :: M|16|262524|a|0|Hive eCDN
+B 864,462,205,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 879,475,10,10 2104:24898 Dot
+T 897,469,156,21 LT Throughput_Manager :: M|16|262524|a|0|Throughput Manager
+B 726,506,142,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 741,519,10,10 2104:24899 Dot
+T 759,513,93,21 LT Hive_Control :: M|16|262524|a|0|Hive Control
+B 876,506,218,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 891,519,10,10 2104:24900 Dot
+T 909,513,169,21 LT IT_&_Network_Analytics :: M|16|262524|a|0|IT & Network Analytics
+I 726,661,468,245 2031:25169 Device area
+B 1256,290,543,653 f=FFFFFF s=E6E5E3/1.5 r=28 Card
+T 1293,328,79,44 LT Card_title :: M|34|0B0A08|a|-0.68|After
+T 1293,382,468,62 LT Card_text :: R|22|6D6C6B|30.8|-0.22|See how each event performed, and safely raise the bar for the next
+B 1293,462,218,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 1309,475,10,10 2104:24901 Dot
+T 1327,469,169,21 LT IT_&_Network_Analytics :: M|16|262524|a|0|IT & Network Analytics
+B 1519,462,131,36 f=FFFFFF s=E6E5E3/1.5 r=999 Pill
+I 1535,475,10,10 2104:24902 Dot
+T 1553,469,82,21 LT Hive_Focus :: M|16|262524|a|0|Hive Focus
+I 1293,661,468,245 2031:25584 Device area
+## 2037:24889 08 · Before · Know how high you can aim bg=FAFAFA
+B 120,96,92,39 f=0B0A08 s=- r=999 Pill · Before
+T 138,104,56,23 LT Before :: M|18|FFFFFF|a|0|Before
+B 220,96,95,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · During
+T 240,106,56,23 LT During :: M|18|6D6C6B|a|0|During
+B 323,96,82,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · After
+T 343,106,43,23 LT After :: M|18|6D6C6B|a|0|After
+T 120,170,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|Know how high you can aim, before and between events
+I 120,322,820,571 2060:24902 Site readiness
+I 1032,484,44,44 2066:3616 Icon · check
+T 1100,470,563,72 LT Self-service_readiness_checked :: M|28|0B0A08|36.4|0|Self-service readiness checked daily, per site, and before each event
+I 1032,586,44,44 2066:3619 Icon · check
+T 1100,590,604,36 LT Diagnostics_show_what_is_holdi :: M|28|0B0A08|36.4|0|Diagnostics show what is holding a site back
+I 1032,688,44,44 2091:3633 Icon · check
+T 1100,674,582,72 LT Retest_after_a_network_change, :: M|28|0B0A08|36.4|0|Retest after a network change, before it can affect an event
+## 2073:24889 09 · During · Raise the experience for every viewer bg=FAFAFA
+B 120,96,95,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Before
+T 140,106,56,23 LT Before :: M|18|6D6C6B|a|0|Before
+B 223,98,92,39 f=0B0A08 s=- r=999 Pill · During
+T 241,106,56,23 LT During :: M|18|FFFFFF|a|0|During
+B 323,96,82,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · After
+T 343,106,43,23 LT After :: M|18|6D6C6B|a|0|After
+T 120,170,1598,134 LT Title :: M|64|1B1A19|67.2|-1.92|Raise the experience for every viewer,⏎and control it live
+I 120,411,820,461 2073:24901 Chart card
+I 1032,507,44,44 2091:3653 Icon · check
+T 1100,493,540,72 LT Every_site_watches_at_the_best :: M|28|0B0A08|36.4|0|Every site watches at the best level its network can carry
+I 1032,619,44,44 2091:3658 Icon · check
+T 1100,605,500,72 LT Step_in_live,_for_the_sites_th :: M|28|0B0A08|36.4|0|Step in live, for the sites that need it, without touching the rest
+I 1032,731,44,44 2091:3663 Icon · check
+T 1100,717,600,72 LT A_higher_standard_for_the_whol :: M|28|0B0A08|36.4|0|A higher standard for the whole company, without raising risk
+## 2075:24834 10 · After · See how each event performed bg=FAFAFA
+B 120,96,95,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Before
+T 140,106,56,23 LT Before :: M|18|6D6C6B|a|0|Before
+B 223,96,95,42 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · During
+T 243,106,56,23 LT During :: M|18|6D6C6B|a|0|During
+B 326,98,79,39 f=0B0A08 s=- r=999 Pill · After
+T 344,106,43,23 LT After :: M|18|FFFFFF|a|0|After
+T 120,170,1598,134 LT Title :: M|64|1B1A19|67.2|-1.92|See how each event performed,⏎and safely raise the bar
+I 120,385,820,512 2075:24846 Post-event card
+I 1032,507,44,44 2091:3643 Icon · check
+T 1100,493,490,72 LT A_deep_look_at_every_event:_wh :: M|28|0B0A08|36.4|0|A deep look at every event: what happened, where, and why.
+I 1032,619,44,44 2091:3638 Icon · check
+T 1100,605,470,72 LT What_to_fix_first,_and_which_s :: M|28|0B0A08|36.4|0|What to fix first, and which sites can go higher
+I 1032,731,44,44 2091:3648 Icon · check
+T 1100,717,600,72 LT A_record_of_how_the_video_expe :: M|28|0B0A08|36.4|0|A record of how the video experience keeps improving
+## 2076:24834 11 · Trusted by leading enterprises bg=FAFAFA
+T 120,96,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|Trusted by leading enterprises
+I 120,239,1680,664 2076:24845 Logo grid

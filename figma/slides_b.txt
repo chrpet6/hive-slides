@@ -1,0 +1,203 @@
+## 2078:24891 12 · A higher standard in practice · numbers bg=FAFAFA
+T 120,96,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|What a higher standard looks like in practice
+B 120,239,828,664 f=FFFFFF s=E6E5E3/1.5 r=28 Stat card · Pharma
+T 178,301,532,47 LT Customer_descriptor :: M|36|1B1A19|a|-0.36|Global pharmaceutical company
+T 178,539,450,202 LT Number :: M|220|1A6872|202.4|-8.8|90%
+T 178,761,560,84 LT Label :: M|32|1B1A19|41.6|-0.32|of viewers received 1080p at the largest internal event
+B 972,239,828,664 f=FFFFFF s=E6E5E3/1.5 r=28 Stat card · Semiconductor
+T 1030,301,596,47 LT Customer_descriptor :: M|36|1B1A19|a|-0.36|Global semiconductor manufacturer
+T 1030,539,450,202 LT Number :: M|220|1A6872|202.4|-8.8|98%
+T 1030,761,600,84 LT Label :: M|32|1B1A19|41.6|-0.32|of viewing in 1080p across 14,000 viewers, with 0 incidents
+## 2080:24894 13 · A higher standard in practice · quote bg=FAFAFA
+I 120,159,680,680 2080:24922 Customer panel
+T 912,297,888,260 LT Quote :: M|54|1B1A19|64.8|-1.08|“If you are serious about video experience and the impact it will create for your enterprise – you need Hive.”
+I 912,605,96,96 2082:24898 Portrait · Waseem Ahmad
+T 1032,616,212,36 LT Name :: M|28|0B0A08|36.4|0|Waseem Ahmad
+T 1032,656,516,34 LT Role :: R|26|6D6C6B|33.8|0|Global Lead, Live Video Services (ETlive), EY
+## 2083:24897 14 · Let’s start with where you’re headed bg=FAFAFA
+T 120,96,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|Let’s start with where you’re headed
+T 120,187,1598,40 LT Body :: R|28|6D6C6B|40|0|What’s the next big change your people need to understand?
+B 120,365,544,512 f=FFFFFF s=E6E5E3/1.5 r=28 Step card · 1
+I 166,411,120,120 2085:24897 Icon · large
+T 166,644,453,38 LT Card_title :: M|32|0B0A08|37.8|-0.64|1. Your situation
+T 166,696,453,136 LT Card_text :: R|24|6D6C6B|33.6|0|Bring together the relevant business and technical stakeholders. Confirm what works today, where the gaps are and what you want to achieve
+B 688,365,544,512 f=FFFFFF s=E6E5E3/1.5 r=28 Step card · 2
+I 734,411,120,120 2085:24906 Icon · large
+T 734,644,453,38 LT Card_title :: M|32|0B0A08|37.8|-0.64|2. Product deep dive and demo
+T 734,696,453,136 LT Card_text :: R|24|6D6C6B|33.6|0|Explore how Hive could address your priorities, with a focused walkthrough and demo tailored to your situation.
+B 1256,365,544,512 f=FFFFFF s=E6E5E3/1.5 r=28 Step card · 3
+I 1302,411,120,120 2085:24911 Icon · large
+T 1302,644,453,38 LT Card_title :: M|32|0B0A08|37.8|-0.64|3. Proof of value
+T 1302,696,453,136 LT Card_text :: R|24|6D6C6B|33.6|0|Agree on success criteria, deploy in your environment and measure the results against the value we set out to deliver.
+## 2090:24897 15 · About Hive bg=FAFAFA
+T 120,96,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|About Hive
+T 120,187,1598,40 LT Body :: R|28|6D6C6B|40|0|Who we are, the events we serve, and how we protect your data.
+B 120,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Hive at a glance
+T 166,411,82,80 LT Number :: R|80|A9A8A7|80|-2.4|01
+T 166,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Hive at a glance
+T 166,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|Who we are and who we work with
+B 546,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Event types
+T 592,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|02
+T 592,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Event types
+T 592,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|The live events where experience matters most
+B 972,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Security and priv
+T 1018,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|03
+T 1018,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Security and privacy
+T 1018,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|How your data and network stay protected
+B 1398,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Questions we ofte
+T 1444,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|04
+T 1444,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Questions we⏎often hear
+T 1444,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|Answers to common questions
+## 2094:24897 16 · Hive at a glance bg=FAFAFA
+T 120,96,820,195 LT Title :: M|62|1B1A19|65.1|-1.86|We help enterprises⏎align their people through⏎better video experiences.
+T 120,783,640,120 LT Body :: R|28|6D6C6B|40|0|The Video Experience Platform for strategic live video. Headquartered in Stockholm, with customers worldwide.
+B 1020,96,378,391 f=FFFFFF s=E6E5E3/1.5 r=28 Stat card · 19
+T 1062,130,109,99 LT Number :: M|108|1A6872|99.4|-4.32|19
+T 1062,374,295,72 LT Label :: M|28|1B1A19|36.4|-0.28|years focused on enterprise video
+B 1422,96,378,391 f=FFFFFF s=E6E5E3/1.5 r=28 Stat card · 119
+T 1464,130,144,99 LT Number :: M|108|1A6872|99.4|-4.32|119
+T 1464,410,295,36 LT Label :: M|28|1B1A19|36.4|-0.28|enterprise customers
+G 1020,511,377,391 teal-dawn r=28 Stat card · 17M+
+T 1060,543,245,99 LT Number :: M|108|FFFFFF|99.4|-4.32|17M+
+T 1060,791,297,72 LT Label :: M|28|FFFFFF|36.4|-0.28|viewers reached in live events last year
+B 1421,511,380,391 f=FFFFFF s=E6E5E3/1.5 r=28 Stat card · 35+
+T 1462,545,193,99 LT Number :: M|108|1A6872|99.4|-4.32|30+
+T 1462,789,297,72 LT Label :: M|28|1B1A19|36.4|-0.28|integrations with video platforms
+## 2095:24897 17 · Event types bg=FAFAFA
+T 120,96,820,204 LT Title :: M|65|1B1A19|68.2|-1.95|The live events where⏎the video experience⏎matters most
+B 120,599,211,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Town halls
+I 144,627,10,10 2098:25034 Dot
+T 166,614,138,36 LT Town_halls :: M|28|262524|a|0|Town halls
+B 343,599,295,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Product releases
+I 367,627,10,10 2098:25035 Dot
+T 389,614,222,36 LT Product_releases :: M|28|262524|a|0|Product releases
+B 120,678,359,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · M&A communications
+I 144,706,10,10 2098:25036 Dot
+T 166,693,286,36 LT M&A_communications :: M|28|262524|a|0|M&A communications
+B 491,678,332,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Leadership updates
+I 515,706,10,10 2098:25037 Dot
+T 537,693,259,36 LT Leadership_updates :: M|28|262524|a|0|Leadership updates
+B 120,757,559,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Major organizational an
+I 144,785,10,10 2098:25038 Dot
+T 166,772,486,36 LT Major_organizational_announcem :: M|28|262524|a|0|Major organizational announcements
+B 120,836,576,67 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Transformation and stra
+I 144,864,10,10 2098:25039 Dot
+T 166,851,503,36 LT Transformation_and_strategy_pr :: M|28|262524|a|0|Transformation and strategy programs
+I 1020,96,780,807 2095:24941 Photo · camera crew filming executive
+## 2098:24897 18 · Security and privacy bg=262524
+T 120,96,1598,67 LT Title :: M|64|FAF9F8|67.2|-1.92|Your data and your network stay protected
+T 120,187,1598,40 LT Body :: R|28|A9A8A7|40|0|ISO/IEC 27001:2022 certified · SOC 2 Type II · GDPR compliant · High security maturity, per Kudelski Security
+B 120,365,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Certified and a
+I 162,403,80,80 2100:24897 Icon box
+T 162,546,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Certified and audited
+B 688,365,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Private by desi
+I 730,403,80,80 2100:24904 Icon box
+T 730,546,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Private by design
+B 1256,365,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Built for priva
+I 1298,403,80,80 2100:24918 Icon box
+T 1298,546,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Built for privacy laws
+B 120,646,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Every update te
+I 162,683,80,80 2100:24928 Icon box
+T 162,827,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Every update tested
+B 688,646,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Secure cloud ho
+I 730,683,80,80 2100:24935 Icon box
+T 730,827,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Secure cloud hosting
+B 1256,646,544,257 f=FFFFFF@5 s=FFFFFF@12/1.5 r=28 Control card · Ready for enter
+I 1298,683,80,80 2100:24942 Icon box
+T 1298,827,461,38 LT Card_title :: M|32|FAF9F8|37.8|-0.64|Ready for enterprise networks
+## 2106:24897 19 · Questions we hear bg=FAFAFA
+T 120,96,528,67 LT Title :: M|64|1B1A19|67.2|-1.92|Questions we hear
+B 120,235,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 158,281,753,35 LT Question :: M|28|1B1A19|35|-0.28|“Teams already adjusts quality for each viewer.”
+T 158,328,753,68 LT Answer :: R|24|6D6C6B|34.3|0|Hive adds another layer of quality control, with tailored settings that maintain consistent quality instead of constantly adjusting.
+B 972,235,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 1010,264,753,35 LT Question :: M|28|1B1A19|35|-0.28|“Microsoft eCDN is included. Why add Hive?”
+T 1010,311,753,102 LT Answer :: R|24|6D6C6B|34.3|0|Microsoft eCDN delivers the stream. With Hive you also see what each site can carry before the event, step in while it is live, and see what every viewer got afterward.
+B 120,466,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 158,511,753,35 LT Question :: M|28|1B1A19|35|-0.28|“We don’t have a bandwidth problem.”
+T 158,558,753,68 LT Answer :: R|24|6D6C6B|34.3|0|Then bandwidth isn’t what sets the level. How do your events score on reliability, quality, and latency at each site?
+B 972,466,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 1010,511,753,35 LT Question :: M|28|1B1A19|35|-0.28|“Our events work fine today.”
+T 1010,558,753,68 LT Answer :: R|24|6D6C6B|34.3|0|Working is the minimum. Is every viewer getting the best experience their network can carry, at every event?
+B 120,696,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 158,742,753,35 LT Question :: M|28|1B1A19|35|-0.28|“Viewer data raises privacy concerns.”
+T 158,789,753,68 LT Answer :: R|24|6D6C6B|34.3|0|Hive never stores video or credentials in its analytics, and only your organization can link data to people.
+B 972,696,828,207 f=FFFFFF s=E6E5E3/1.5 r=28 Question card
+T 1010,742,753,35 LT Question :: M|28|1B1A19|35|-0.28|“We’re moving to a new video platform.”
+T 1010,789,753,68 LT Answer :: R|24|6D6C6B|34.3|0|Hive moves with you. Readiness checks, delivery, and analytics carry over between supported platforms.
+## 2111:21788 20 · Our platform bg=FAFAFA
+T 120,96,1598,67 LT Title :: M|64|1B1A19|67.2|-1.92|Our platform
+T 120,187,1598,40 LT Body :: R|28|6D6C6B|40|0|How the platform works, then each product in detail.
+B 120,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Platform overview
+T 166,411,82,80 LT Number :: R|80|A9A8A7|80|-2.4|01
+T 166,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Platform overview
+T 166,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|The platform as a whole
+B 546,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Where Hive fits
+T 592,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|02
+T 592,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Where Hive fits
+T 592,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|How Hive works with the platforms you use
+B 972,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · The VX score
+T 1018,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|03
+T 1018,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|The VX score
+T 1018,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|How we measure the video experience
+B 1398,365,402,512 f=FFFFFF s=E6E5E3/1.5 r=28 Topic card · Product slides
+T 1444,411,100,80 LT Number :: R|80|A9A8A7|80|-2.4|04
+T 1444,674,311,76 LB Card_title :: M|32|0B0A08|37.8|-0.64|Our products
+T 1444,764,311,68 LT Card_text :: R|24|6D6C6B|33.6|0|How they can enable better video experiences for you
+## 2114:21788 21 · Platform overview bg=FAFAFA
+T 120,96,1152,67 LT Title :: M|64|1B1A19|67.2|-1.92|Hive Video Experience Platform overview
+B 120,235,402,668 f=F0EFEE s=- r=36 Phase · Before
+B 148,263,120,45 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · Before
+I 166,281,10,10 2114:21826 Dot
+T 186,273,63,26 LT Before :: M|20|262524|a|0|Before
+T 148,328,346,77 LT Phase_heading :: M|32|1B1A19|38.4|-0.64|Know how high⏎you can aim
+B 148,433,346,442 f=FFFFFF s=- r=20 Capability card
+I 176,461,48,48 2333:2436 Icon · Lucide · gauge
+T 176,777,290,70 LT Card_title :: M|28|0B0A08|35|-0.28|Video experience readiness
+B 546,235,828,668 f=F0EFEE s=- r=36 Phase · During
+B 574,263,120,45 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · During
+I 592,281,10,10 2114:21836 Dot
+T 612,273,63,26 LT During :: M|20|262524|a|0|During
+T 574,328,772,77 LT Phase_heading :: M|32|1B1A19|38.4|-0.64|Raise the experience for every viewer,⏎and control it live
+B 574,433,378,213 f=FFFFFF s=- r=20 Capability card
+I 602,461,48,48 2333:2439 Icon · Lucide · network
+T 602,548,322,70 LT Card_title :: M|28|0B0A08|35|-0.28|Enterprise content delivery network (eCDN)
+B 968,433,378,213 f=FFFFFF s=- r=20 Capability card
+I 996,461,48,48 2333:2445 Icon · Lucide · sliders-horizontal
+T 996,548,322,70 LT Card_title :: M|28|0B0A08|35|-0.28|Site-specific throughput management
+B 574,662,378,213 f=FFFFFF s=- r=20 Capability card
+I 602,690,48,48 2333:2455 Icon · Lucide · radio
+T 602,777,322,70 LT Card_title :: M|28|0B0A08|35|-0.28|Real-time control of live events
+B 968,662,378,213 f=FFFFFF s=- r=20 Capability card
+I 996,690,48,48 2333:2461 Icon · Lucide · activity
+T 996,777,322,70 LT Card_title :: M|28|0B0A08|35|-0.28|Live video performance analytics
+B 1398,235,402,668 f=F0EFEE s=- r=36 Phase · After
+B 1426,263,105,45 f=FFFFFF s=E6E5E3/1.5 r=999 Pill · After
+I 1444,281,10,10 2114:21853 Dot
+T 1464,273,48,26 LT After :: M|20|262524|a|0|After
+T 1426,328,346,77 LT Phase_heading :: M|32|1B1A19|38.4|-0.64|See how each⏎event performed
+B 1426,433,346,213 f=FFFFFF s=- r=20 Capability card
+I 1454,461,48,48 2333:2463 Icon · Lucide · bar-chart-3
+T 1454,548,290,70 LT Card_title :: M|28|0B0A08|35|-0.28|Post-event video performance analytics
+B 1426,662,346,213 f=FFFFFF s=- r=20 Capability card
+I 1454,690,48,48 2333:2468 Icon · Lucide · users
+T 1454,777,290,70 LT Card_title :: M|28|0B0A08|35|-0.28|Reach and impact analytics
+## 2117:21788 22 · Where Hive fits bg=FAFAFA
+T 120,96,1689,67 LT Title :: M|64|1B1A19|67.2|-1.92|Raise the experience on the video platforms you already use
+B 120,235,508,668 f=FFFFFF s=E6E5E3/1.5 r=28 Step · Your live event
+T 166,281,417,92 LT Step_title :: M|40|0B0A08|46|-0.8|Your live event
+T 166,393,417,102 LT Step_text :: R|24|6D6C6B|34.3|0|Runs on the video platforms you already use, such as Microsoft Teams, Kaltura, or Vimeo.
+I 166,795,36,36 2117:21848 Icon · check
+T 218,795,365,62 LT Check_text :: M|24|0B0A08|31.2|0|No on-premises servers
+I 648,549,40,40 2117:21853 Arrow
+B 708,235,505,668 f=1A6872 s=- r=28 Step · Hive Video Experience P
+T 752,279,417,92 LT Step_title :: M|40|FFFFFF|46|-0.8|Hive Video Experience Platform
+T 752,391,417,68 LT Step_text :: R|24|FFFFFF|34.3|0|Helps you raise the experience before, during, and after every live event.
+I 752,797,36,36 2117:21860 Icon · check
+T 804,797,365,62 LT Check_text :: M|24|FFFFFF|31.2|0|Runs in VPN and⏎zero-trust environments
+I 1232,549,40,40 2117:21865 Arrow
+B 1292,235,508,668 f=FFFFFF s=E6E5E3/1.5 r=28 Step · Your viewers
+T 1338,281,417,92 LT Step_title :: M|40|0B0A08|46|-0.8|Your viewers
+T 1338,393,417,102 LT Step_text :: R|24|6D6C6B|34.3|0|In offices, on VPN, and remote, each with the best experience their network can carry.
+I 1338,795,36,36 2117:21872 Icon · check
+T 1390,795,365,62 LT Check_text :: M|24|0B0A08|31.2|0|Data encrypted in transit⏎and at rest

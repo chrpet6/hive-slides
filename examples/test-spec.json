@@ -1,0 +1,10 @@
+{
+  "output": "out/Test composed deck.pptx",
+  "slides": [
+    {"from": 1, "text": {"Video experiences for the live events that bring people along": "Live events that 40,000 Acme employees actually watch"}},
+    {"from": 12, "text": {"Global pharmaceutical company": "Acme Bank, Nordics", "90%": "94%", "of viewers received 1080p at the largest internal event": "of viewers watched the Q3 all-hands in 1080p"}},
+    {"from": 7, "text": {"Enterprises are raising their video standard with Hive": "Enterprises everywhere are raising their video standard with Hive, every single quarter of the year"}},
+    {"from": 17, "image": {"Photo · camera crew filming executive": "assets/nodes/2011-24891.png"}},
+    {"from": 25}
+  ]
+}

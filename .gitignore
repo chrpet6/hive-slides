@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+~$*
+out/qa/
+out/render/
+out/sample/
+out/_crop_*
+out/Hive layout examples.*
+out/Test composed deck.pptx
