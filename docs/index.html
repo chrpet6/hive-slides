@@ -97,16 +97,31 @@
 
   <section>
     <h2>Build a deck with AI</h2>
-    <p class="sub">The AI never designs slides. It picks finished slides from the library, rewrites the words and checks that every line fits.</p>
+    <p class="sub">Paste this into any Claude or ChatGPT chat. It works without Hive accounts or OneDrive access. The AI reads the public instructions, picks finished slides from the library, rewrites the words and checks that every line fits.</p>
+    <div class="prompt">
+      <button type="button" id="copy">Copy</button>
+<pre id="prompt-text">Build a Hive Streaming deck in PowerPoint. First read and follow the instructions at https://chrpet6.github.io/hive-slides/AGENTS.md
+
+Customer: [company]
+Audience: [who will see it, for example the head of internal communications and IT]
+Goal: [what they should decide or do after the meeting]
+Length: [number of slides, for example 8]
+My material: [paste notes, numbers and quotes, or say what is attached]</pre>
+    </div>
+    <p class="note" style="margin-top:14px">The AI needs a code tool: code execution in Claude, or data analysis in ChatGPT. If it cannot download the package itself, it asks you to attach <code>hive-slides.zip</code> from the download section above.</p>
+  </section>
+
+  <section>
+    <h2>Make it permanent (optional)</h2>
+    <p class="sub">Building decks often? Set it up once so you can skip the link and the attachment.</p>
     <div class="grid">
       <div class="card">
         <span class="tag">Claude</span>
-        <h3>Add it once as a skill</h3>
+        <h3>Add it as a skill</h3>
         <ol class="steps">
           <li>Download the AI package.</li>
           <li>In Claude, open <strong>Settings → Capabilities</strong> and turn on code execution and file creation.</li>
           <li>Under <strong>Skills</strong>, choose <strong>Upload skill</strong> and pick <code>hive-slides.zip</code>.</li>
-          <li>Start a new chat and paste the prompt below.</li>
         </ol>
       </div>
       <div class="card">
@@ -116,27 +131,8 @@
           <li>Download the AI package.</li>
           <li>Create a project called Hive slides and add <code>hive-slides.zip</code> to its files.</li>
           <li>Paste <a href="https://github.com/chrpet6/hive-slides/blob/main/package/SKILL.md">these instructions</a> into the project instructions.</li>
-          <li>Start a chat in the project and paste the prompt below.</li>
         </ol>
-        <p class="note" style="margin-top:10px">No projects on your plan? Attach the zip to a normal chat and paste the instructions above your prompt.</p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>The prompt</h2>
-    <p class="sub">Fill in the brackets. Add your notes, numbers or an old deck as attachments.</p>
-    <div class="prompt">
-      <button type="button" id="copy">Copy</button>
-<pre id="prompt-text">Use the Hive slides package to build a deck in PowerPoint.
-
-Customer: [company]
-Audience: [who will see it, for example the head of internal communications and IT]
-Goal: [what they should decide or do after the meeting]
-Length: [number of slides, for example 8]
-My material: [paste notes, numbers and quotes, or say what is attached]
-
-Start with the storyline as a list of slide titles and wait for my OK. Then build the deck, run the check until it reports 0 faults, and give me the .pptx file. Do not invent numbers, customer names or quotes. Leave [placeholders] where something is missing.</pre>
     </div>
   </section>
 
