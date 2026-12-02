@@ -402,6 +402,50 @@ def align_card_titles(slide):
             sp.top, sp.height = top, bottom - top
             sp.text_frame._txBody.find(qn("a:bodyPr")).set("anchor", "b")
 
+# ---------- embedded Geist ----------
+# Without embedded fonts, PowerPoint on a machine without Geist (and Present in Teams) falls back
+# to Calibri. PowerPoint stores embedded TrueType fonts as uncompressed Embedded OpenType (.fntdata).
+# Geist is OFL with fsType 0, so embedding is allowed. Every deck built from the library inherits
+# these font parts, because compose.py and hive_slides.py start from the library file.
+FONTS = [("Geist", "Geist-Regular.ttf"), ("Geist Medium", "Geist-Medium.ttf")]
+
+def eot(path):
+    import struct
+    from fontTools.ttLib import TTFont
+    data = open(path, "rb").read()
+    f = TTFont(path)
+    os2 = f["OS/2"]
+    p = os2.panose
+    panose = bytes([p.bFamilyType, p.bSerifStyle, p.bWeight, p.bProportion, p.bContrast,
+                    p.bStrokeVariation, p.bArmStyle, p.bLetterForm, p.bMidline, p.bXHeight])
+    head = struct.pack("<LLLL10sBBLHHLLLLLLL4L", 0, len(data), 0x00020002, 0, panose, 1, os2.fsSelection & 1,
+                       os2.usWeightClass, os2.fsType, 0x504C,
+                       os2.ulUnicodeRange1, os2.ulUnicodeRange2, os2.ulUnicodeRange3, os2.ulUnicodeRange4,
+                       os2.ulCodePageRange1, os2.ulCodePageRange2, f["head"].checkSumAdjustment, 0, 0, 0, 0)
+    names = b""
+    for nid in (1, 2, 5, 4):  # family, style, version, full name
+        s = (f["name"].getDebugName(nid) or "").encode("utf-16-le")
+        names += struct.pack("<HH", 0, len(s)) + s
+    out = bytearray(head + names + struct.pack("<HHLLHHLL", 0, 0, 0, 0, 0, 0, 0, 0) + data)
+    struct.pack_into("<L", out, 0, len(out))
+    return bytes(out)
+
+def embed_fonts(prs):
+    from pptx.opc.package import Part
+    pres = prs._element
+    pres.set("embedTrueTypeFonts", "1")
+    pres.set("saveSubsetFonts", "0")  # keep every glyph so people can type new text
+    lst = parse_xml(f'<p:embeddedFontLst {NSDECL}/>')
+    for i, (face, fname) in enumerate(FONTS, 1):
+        part = Part(PackURI(f"/ppt/fonts/font{i}.fntdata"), "application/x-fontdata", prs.part.package,
+                    eot(os.path.join(HERE, "package", "fonts", fname)))
+        rid = prs.part.relate_to(part, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/font")
+        lst.append(parse_xml(f'<p:embeddedFont {NSDECL}><p:font typeface="{face}" pitchFamily="2" charset="0"/>'
+                             f'<p:regular r:id="{rid}"/></p:embeddedFont>'))
+    # schema order: ... sldSz, notesSz, smartTags, embeddedFontLst, custShowLst, ..., defaultTextStyle
+    anchor = pres.find(qn("p:notesSz"))
+    anchor.addnext(lst)
+
 def save_potx(prs, path):
     buf = io.BytesIO(); prs.save(buf); buf.seek(0)
     with zipfile.ZipFile(buf) as zin, zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as zout:
@@ -421,6 +465,7 @@ def build():
     for name, S in (("33 · Icons", icons_slide()), ("34 · Illustrations", illus_slide()), ("35 · Components and tokens", components_slide())):
         sl = add_slide(prs, "Light", S, "Library")
         sl._element.find('p:cSld', NS).set('name', name)
+    embed_fonts(prs)
     os.makedirs(OUT, exist_ok=True)
     prs.save(os.path.join(OUT, "Hive slide library.pptx"))
     save_potx(prs, os.path.join(OUT, "Hive Master Deck 2026.potx"))
