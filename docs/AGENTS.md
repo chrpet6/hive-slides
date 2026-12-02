@@ -6,10 +6,10 @@ You never design slides. You pick finished slides from the Hive slide library, s
 
 ## 1. Get the package
 
-The package is public: https://github.com/chrpet6/hive-slides/releases/latest/download/hive-slides.zip
+The package is public: https://github.com/hivestreaming/hive-slides/releases/latest/download/hive-slides.zip
 
 - **If you can download files in your code tool,** download that zip, unzip it and work inside the `hive-slides` folder.
-- **If you cannot download,** ask the user to download `hive-slides.zip` from https://chrpet6.github.io/hive-slides/ and attach it to this chat. Then unzip it and work inside `hive-slides`.
+- **If you cannot download,** ask the user to download `hive-slides.zip` from https://hivestreaming.github.io/hive-slides/ and attach it to this chat. Then unzip it and work inside `hive-slides`.
 - **If you cannot run code at all,** say so in one sentence. Then do steps 2 and 3 below and give the user the storyline and the build spec, so that someone with a code tool can build the deck.
 
 Inside the package, `SKILL.md` is the full instruction and `library-index.md` lists every slide and every text you can swap. Read both before you choose slides.
