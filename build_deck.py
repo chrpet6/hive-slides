@@ -14,6 +14,7 @@ from pptx import Presentation
 from pptx.opc.constants import RELATIONSHIP_TYPE as RT
 from pptx.opc.packuri import PackURI
 from pptx.oxml import parse_xml
+from pptx.oxml.ns import qn
 from pptx.parts.slide import SlideLayoutPart
 from pptx.util import Emu
 
@@ -385,6 +386,22 @@ def add_slide(prs, layout_name, S, section_name):
     # section placeholder last in z-order is fine; keep it
     return slide
 
+def align_card_titles(slide):
+    """Card titles in one row share a bottom edge in Figma but not a height: a one-line title sits
+    lower than its two-line neighbours. When a seller writes one-line titles everywhere, the row
+    goes uneven. Give every title in the row the tallest box and anchor it to the bottom."""
+    rows = {}
+    for sp in slide.shapes:
+        if sp.name == "Card title":
+            rows.setdefault(round((sp.top + sp.height) / 25400), []).append(sp)  # bottom edge, 2 pt buckets
+    for row in rows.values():
+        if len(row) < 2 or len({sp.height for sp in row}) == 1:
+            continue
+        top, bottom = min(sp.top for sp in row), max(sp.top + sp.height for sp in row)
+        for sp in row:
+            sp.top, sp.height = top, bottom - top
+            sp.text_frame._txBody.find(qn("a:bodyPr")).set("anchor", "b")
+
 def save_potx(prs, path):
     buf = io.BytesIO(); prs.save(buf); buf.seek(0)
     with zipfile.ZipFile(buf) as zin, zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as zout:
@@ -399,6 +416,7 @@ def build():
     for s in parse():
         layout = "Cover" if s["num"] == 1 else ("Dark" if s["bg"] == "262524" else "Light")
         sl = add_slide(prs, layout, build_slide(s), section(s["num"]))
+        align_card_titles(sl)
         sl._element.find('p:cSld', NS).set('name', f'{s["num"]:02d} · {s["name"]}')
     for name, S in (("33 · Icons", icons_slide()), ("34 · Illustrations", illus_slide()), ("35 · Components and tokens", components_slide())):
         sl = add_slide(prs, "Light", S, "Library")
